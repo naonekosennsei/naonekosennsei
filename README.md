@@ -17,6 +17,20 @@ I build practical tools for photogrammetry, measured drawings, and photo workflo
 | **AI_clip** | Illustratorのパスを枠や線で切り出し、編集できるデータに。<br>Extract and split editable vector paths in Illustrator. | [配布・利用条件 / Download & terms](https://github.com/naonekosennsei/AI_clip/releases) · [GitHub](https://github.com/naonekosennsei/AI_clip) |
 | **Nyaw Name** | 現場写真の一括リネーム、RAW/JPEG照合、比較、PDF一覧出力。<br>Batch photo renaming, RAW/JPEG matching, comparison, and PDF contact sheets. | [Download](https://github.com/naonekosennsei/Nyaw_Name/releases) · [紹介・動画](https://naonekosennsei.github.io/Nyaw_Name_site/) · [GitHub](https://github.com/naonekosennsei/Nyaw_Name) |
 
+## More tools / その他の制作物
+
+図面作成や写真整理のために公開している小さなツールです。  
+Smaller utilities for drawing and photo workflows.
+
+| Tool / ツール | Purpose / 用途 |
+| --- | --- |
+| [**Illustrator 長さ・深さ計測 / Length & depth measurement**](https://github.com/naonekosennsei/-Measuring-length-and-depth-in-Illustrator) | Illustrator上で長さ・深さを計測する、考古学報告書の図面整理用スクリプト。<br>An Illustrator measurement script for archaeological report drawings. |
+| [**3Dポリライン → 3Dスプライン / 3D polyline to spline**](https://github.com/naonekosennsei/Converting-3D-polylines-to-3D-splines-3D-3D-) | DXFの3Dポリラインからスプラインを作成するPythonツール。<br>A Python utility for converting 3D polylines in DXF files to splines. |
+| [**PNG → JPG**](https://github.com/naonekosennsei/PNG_to_JPG.py) | PNGのスクリーンショットを、旧いCADでも取り込めるJPGへ変換。<br>Convert PNG screenshots to JPG for older CAD software. |
+
+[**公開リポジトリ一覧 / Browse public repositories →**](https://github.com/naonekosennsei?tab=repositories&type=public)  
+[過去の公開物：PhotoMet コミケ108版 / Earlier project: PhotoMet C108](https://github.com/naonekosennsei/Photomet_108comikeBan)
+
 ## Fotogra 3D Surveying / ふぉとぐら3D測図
 
 **3Dモデルを作って、終わりにしない。**
