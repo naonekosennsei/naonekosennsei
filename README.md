@@ -1,78 +1,61 @@
-# naonekosennsei
+# sabakanF
 
-考古学調査・遺跡測量・図面作成をしながら、
-フォトグラメトリソフト **ふぉとぐら3D 測図** を個人開発しています。
+**写真から、3Dへ。3Dから、図面へ。**  
+**From photographs to 3D models and measured drawings.**
 
-## PhotoMet
+考古学調査・遺跡測量・図面作成に携わりながら、写真整理、3D復元、作図を支えるソフトを個人開発しています。  
+I build practical tools for photogrammetry, measured drawings, and photo workflows, informed by archaeological fieldwork in Japan.
 
-写真から3Dモデルを生成し、
-考古学・発掘調査での実測図作成までつなげることを目的とした
-フォトグラメトリ / 3D測量ソフトです。
+**[海外向け / International — Fotogra 3D Surveying（Gumroad）](https://sabakanf.gumroad.com/l/fotogra3d)**  
+**[国内向け / Japan — ふぉとぐら3D測図（BOOTH）](https://sabakanf.booth.pm/items/9199359)**
 
-### 主な機能
+## Tools / 制作しているもの
 
-- SfM / カメラアライメント
-- Depth / Dense Reconstruction
-- メッシュ・テクスチャ生成
-- GCP / 測量座標対応
-- オルソ画像出力
-- レイヤー分けトレース
-- Polyline / Spline DXF出力
-- 遺構・遺物の実測図作成支援
+| Tool | What it does / できること | Links |
+| --- | --- | --- |
+| **Fotogra 3D Surveying / ふぉとぐら3D測図** | 写真から3Dモデルを作り、計測・トレース・DXF出力へ。<br>Photogrammetry, measurement, tracing, and DXF export. | [Gumroad / EN](https://sabakanf.gumroad.com/l/fotogra3d) · [BOOTH / JP](https://sabakanf.booth.pm/items/9199359) · [紹介・動画](https://naonekosennsei.github.io/photogra3d-site/) |
+| **AI_clip** | Illustratorのパスを枠や線で切り出し、編集できるデータに。<br>Extract and split editable vector paths in Illustrator. | [配布・利用条件 / Download & terms](https://github.com/naonekosennsei/AI_clip/releases) · [GitHub](https://github.com/naonekosennsei/AI_clip) |
+| **Nyaw Name** | 現場写真の一括リネーム、RAW/JPEG照合、比較、PDF一覧出力。<br>Batch photo renaming, RAW/JPEG matching, comparison, and PDF contact sheets. | [Download](https://github.com/naonekosennsei/Nyaw_Name/releases) · [紹介・動画](https://naonekosennsei.github.io/Nyaw_Name_site/) · [GitHub](https://github.com/naonekosennsei/Nyaw_Name) |
 
-## 3D復元例
+## Fotogra 3D Surveying / ふぉとぐら3D測図
 
-実際のPhotoMetによる3D復元例です。露頭・岩壁のような大規模対象から、小物まで処理できます。
+**3Dモデルを作って、終わりにしない。**
 
-### 北川露頭
+写真から復元した3Dモデルに座標や尺度を合わせ、必要な線をトレースし、図面として使えるDXFへ。
+遺構・遺物の記録からCADでの仕上げまでをつなぐ、Windows向けのフォトグラメトリ・測図ソフトです。
 
-<p align="center">
-  <img src="assets/kitagawa.jpg" width="95%" alt="北川露頭の3D復元">
-</p>
+A Windows photogrammetry and surveying application that connects 3D reconstruction with drawing production: align coordinates and scale, trace the model, then export the linework to CAD.
 
-### 天竜峡・岩壁
+- **3D復元 / Reconstruction** — 写真からメッシュ・テクスチャを生成。
+- **座標・尺度 / Coordinates & scale** — マーカー・GCPによる座標合わせ。
+- **作図 / Drawing** — 3Dモデル上のスプライントレース、レイヤー管理、断面作成。
+- **出力 / Export** — SPLINE・PolylineのDXF出力、縮尺を指定した画像出力。
 
-<table>
-  <tr>
-    <td align="center"><b>Texture View</b></td>
-    <td align="center"><b>Mesh View</b></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/tenryukyo-texture.jpg" width="100%" alt="天竜峡 岩壁 テクスチャ表示"></td>
-    <td width="50%"><img src="assets/tenryukyo-mesh.jpg" width="100%" alt="天竜峡 岩壁 メッシュ表示"></td>
-  </tr>
-</table>
+**[英語版を購入 / Get the English edition](https://sabakanf.gumroad.com/l/fotogra3d)** · **[日本語版を購入 / Get the Japanese edition](https://sabakanf.booth.pm/items/9199359)**  
+[画面例・16本の操作動画 / Screenshots & tutorials (Japanese)](https://naonekosennsei.github.io/photogra3d-site/)
 
-### 小物復元
+## AI_clip
 
-<table>
-  <tr>
-    <td align="center"><b>Texture View</b></td>
-    <td align="center"><b>Mesh View</b></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/figure-texture.jpg" width="100%" alt="小物 テクスチャ表示"></td>
-    <td width="50%"><img src="assets/figure-mesh.jpg" width="100%" alt="小物 メッシュ表示"></td>
-  </tr>
-</table>
+**Illustratorの図面から、必要な部分を編集できるパスとして取り出す。**
 
-## Background
+指定した枠や切断線を使って、パスを切断・抽出するWindows向けツールです。
+ベジェ曲線を曲線として扱い、切り出したデータを別のIllustratorドキュメントで編集できます。
 
-- 考古学発掘調査
-- 遺跡測量
-- Photogrammetry
-- CAD / Illustrator / DTP
-- 3D reconstruction software development
+A Windows tool for extracting and splitting Illustrator artwork into editable paths. Curves remain Bézier curves, and extracted artwork can be copied into another document.
 
-## Projects
+[配布・動作環境・利用条件 / Download, requirements & terms](https://github.com/naonekosennsei/AI_clip/releases) · [操作デモ / Demo](https://www.youtube.com/shorts/T8HsTV4ypKA)
 
-### PhotoMet
-Photogrammetry & measured drawing software for archaeological fieldwork.
+## Nyaw Name
 
-### AIクリップ
-Illustrator上で、指定した枠を使って線を切るためのツール。
+**撮影後の大量の写真を、確認しながら整理する。**
 
-### NyawName
-考古学・発掘調査などで扱う大量写真を、確認しながら効率よく整理・一括リネームするためのWindowsツール。RAW/JPEG照合、連番・桁揃え、CSV対照表、PDF一覧作成などに対応。
+Windows向けの写真整理アプリです。一括リネーム、RAW/JPEG照合、複数画像の比較、PDFコンタクトシート、EXIF情報の活用など、現場写真をまとめる作業を支援します。
 
-[Releases / Download](https://github.com/naonekosennsei/Nyaw_Name/releases)
+A Windows photo workflow app for batch renaming, RAW/JPEG matching, side-by-side comparison, PDF contact sheets, and EXIF metadata tasks.
+
+[ダウンロード / Download](https://github.com/naonekosennsei/Nyaw_Name/releases) · [紹介・操作動画 / Overview & tutorials (Japanese)](https://naonekosennsei.github.io/Nyaw_Name_site/)
+
+---
+
+**Fieldwork → Photos → 3D → Drawings**  
+Archaeology · Surveying · Photogrammetry · CAD · Illustrator · DTP
